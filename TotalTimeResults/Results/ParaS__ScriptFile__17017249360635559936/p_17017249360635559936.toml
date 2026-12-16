@@ -1,0 +1,14 @@
+seed = 1
+topologyfile = "itz_IowaStatewideFiberMap_mod-itz_Missouri_mod-itz_UsSignal_mod"
+interconnectionlevel = "largeinterconnects"
+boostfailures = 1.0
+untilscheduler = 17520.0
+bandwidth_gamma_alpha = 10.0
+bandwidth_gamma_theta = 20.0
+interarrivaltime = 48.0
+servicetime = 4320.0
+kcandidatepaths = 10
+pathsforprotection = 5
+batchperiodinhours = 2160
+compilationalgorithm = "BestAverageEmpiricalAvailabilityCompilation"
+compliancetarget = 0.8

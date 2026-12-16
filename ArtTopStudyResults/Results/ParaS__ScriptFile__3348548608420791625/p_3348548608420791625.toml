@@ -1,0 +1,14 @@
+seed = 1
+topologyfile = "pdiv_0.50__wdiv_0.20__seed_1"
+interconnectionlevel = "nothing"
+boostfailures = 3.0
+untilscheduler = 35000.0
+bandwidth_gamma_alpha = 10.0
+bandwidth_gamma_theta = 20.0
+interarrivaltime = 24.0
+servicetime = 3240.0
+kcandidatepaths = 10
+pathsforprotection = 5
+batchperiodinhours = 2160
+compilationalgorithm = "BestAverageEmpiricalAvailabilityCompilation"
+compliancetarget = 0.0
